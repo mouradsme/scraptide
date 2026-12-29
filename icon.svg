@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#241a4a"/>
+      <stop offset="0.55" stop-color="#7a3b6e"/>
+      <stop offset="1" stop-color="#f59a5b"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2c8c9c"/>
+      <stop offset="1" stop-color="#0e2440"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="52" fill="url(#sky)" stroke="#1a1330" stroke-width="10"/>
+  <circle cx="176" cy="120" r="46" fill="#ffcf6e"/>
+  <rect x="128" y="128" width="96" height="6" fill="#f59a5b"/>
+  <rect x="128" y="142" width="96" height="9" fill="#f59a5b"/>
+  <path d="M13 186 Q 50 172 90 186 T 168 186 T 243 186 L 243 196 Q 243 243 196 243 L 60 243 Q 13 243 13 196 Z" fill="url(#sea)"/>
+  <path d="M13 186 Q 50 172 90 186 T 168 186 T 243 186" fill="none" stroke="#1a1330" stroke-width="9"/>
+  <path d="M13 186 Q 50 172 90 186 T 168 186 T 243 186" fill="none" stroke="#bff3f0" stroke-width="4"/>
+  <!-- bot -->
+  <g stroke="#1a1330" stroke-width="7" stroke-linejoin="round">
+    <rect x="58" y="150" width="104" height="30" rx="15" fill="#2e2638"/>
+    <path d="M110 118 L 176 84" stroke-width="24" stroke-linecap="round" fill="none"/>
+    <path d="M110 118 L 176 84" stroke="#8d3b1c" stroke-width="12" stroke-linecap="round" fill="none"/>
+    <path d="M60 152 L 160 152 L 150 116 L 70 116 Z" fill="#ee7a3c"/>
+    <path d="M80 116 A 28 26 0 0 1 136 116 Z" fill="#ee7a3c"/>
+    <rect x="88" y="96" width="38" height="16" rx="6" fill="#2a2140" stroke-width="5"/>
+  </g>
+  <rect x="96" y="100" width="20" height="8" rx="4" fill="#ffd36b"/>
+  <circle cx="178" cy="83" r="10" fill="#ffd36b" stroke="#1a1330" stroke-width="5"/>
+</svg>
